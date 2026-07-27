@@ -1,0 +1,22 @@
+# Local Python/runtime files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# Generated business artifacts and real HR extracts
+reports/charts/*
+reports/excel/*
+reports/pdf/*
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+database/hr.db
+
+# Keep the explicitly synthetic portfolio CSVs versioned.
+!data/sample_hr_data.csv
+!data/recruitment_data.csv
+!data/payroll.csv
+!data/attendance.csv
